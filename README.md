@@ -56,5 +56,5 @@ java BookingApp
 | Program logic | arrays, menu loop, switch, input validation |
 
 ## Contributions
-- Student A: ____
-- Student B: ____
+Joshua Bontuyan:  
+Earl Adrian Manaba: 

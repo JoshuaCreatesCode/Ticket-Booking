@@ -38,12 +38,12 @@ java BookingApp
 ## Files and suggested split
 | File | Role | Suggested owner |
 |---|---|---|
-| Bookable.java | Interface | Student A |
-| Seat.java | Abstract parent | Student A |
-| RegularSeat.java | Child class | Student A |
-| VipSeat.java | Child class | Student A |
-| Event.java | Event details | Student B |
-| BookingApp.java | Main, menu, booking loop, summary | Student B |
+| Bookable.java | Interface |      |
+| Seat.java | Abstract parent |      |
+| RegularSeat.java | Child class |    |
+| VipSeat.java | Child class |      |
+| Event.java | Event details |      |
+| BookingApp.java | Main, menu, booking loop, summary |      |
 
 ## OOP concepts
 | Concept | Where |
